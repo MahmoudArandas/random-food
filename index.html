@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./stayl/stayl,.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <title>Document</title>
+</head>
+
+<body>
+  <section>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">
+          <div class="d-flex align-items-center justify-content-center ">
+            <img src="./images/i6.png" class="img-title" alt="">
+            <span>
+              <h4 class=" fw-bold">What's For Dinner</h4>
+              <p>Your daily meal inspiration</p>
+            </span>
+          </div>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+      </div>
+      <div class="collapse navbar-collapse">
+        <ul class="navbar-nav me-2  ">
+          <li class="nav-item p-2">
+            <a class="nav-link" href="#"><i class="fa-solid fa-bookmark"></i></a>
+
+          </li>
+          <li class="nav-item p-2">
+            <a class="nav-link" href="#"><i class="fa-solid fa-repeat"></i></a>
+          </li>
+          <li class="nav-item p-2">
+            <a class="nav-link" href="#"><i class="fa-solid fa-gear"></i></a>
+          </li>
+          <li class="nav-item p-2">
+            <a class="nav-link" href="#">Profile</a>
+          </li>
+
+        </ul>
+        <div>
+
+        </div>
+      </div>
+
+      <div class="collapse " id="navbarSupportedContent">
+        <ul class="navbar-nav  bg-danger">
+          <li class="nav-item p-2">
+            <a class="nav-link" href="#"> <i class="fa-solid fa-bookmark"></i> Saved Recipes
+            </a>
+          </li>
+          <li class="nav-item p-2">
+            <a class="nav-link" href="#"><i class="fa-solid fa-repeat"></i> Recent</a>
+          </li>
+          <li class="nav-item p-2">
+            <a class="nav-link" href="#"><i class="fa-solid fa-gear"></i> Settings</a>
+          </li>
+          <li class="nav-item p-2">
+            <a class="nav-link" href="#"> Profile</a>
+          </li>
+
+        </ul>
+        <div>
+
+        </div>
+      </div>
+    </nav>
+  </section>
+
+  <main class="main mt-3">
+
+    <div class="row ">
+
+      <div class="col-lg-6  " id="img-food">
+        <div class="row  h-100 flex-column justify-content-between align-items-center">
+          <div class="col-lg-6">
+            <div class="rat" id="rat">
+              <span class="text-warning"><i class="fa-solid fa-star"></i></span>
+              <span> 4.5 </span>
+              <span>(324 reviews)</span>
+            </div>
+          </div>
+          <div class="col-lg-6  p-0 w-100">
+            <div class=" img-detailes text-center d-flex align-items-center justify-content-center" id="time-info">
+              <div class="prep m-2 w-25 ">
+                <i class="fa-solid fa-clock fs-2 text-warning"></i>
+                <p>Prep Time</p>
+                <h5>15 min</h5>
+              </div>
+              <div class="cook m-2 w-25">
+                <i class="fa-solid fa-fire-burner fs-2 text-danger"></i>
+                <p>Cook Time</p>
+                <h5>15 min</h5>
+              </div>
+              <div class="servings me-3  w-25">
+                <i class="fa-solid fa-people-group fs-2 text-primary"></i>
+                <p>Servings</p>
+                <h5>15 min</h5>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+      </div>
+
+      <div class="food-info  col-lg-6 bg-body">
+
+        <div class="d-flex justify-content-between align-items-start flex-wrap gap-4">
+
+          <div id="text-secondary">
+
+            <span class="badge easy me-2">Easy</span>
+            <span class="badge asian">Asian</span>
+
+            <h2 class="mt-2 fw-bold ">
+              Vegetable Curry
+            </h2>
+
+            <p class="text-secondary ">
+              Hearty vegetarian curry with coconut milk
+            </p>
+
+          </div>
+
+          <div class="d-flex gap-2">
+
+            <button class="icon-btn">
+              <i class="fa-solid fa-bookmark"></i>
+            </button>
+
+            <button class="icon-btn">
+              <i class="fa-solid fa-share-nodes"></i>
+            </button>
+
+          </div>
+
+        </div>
+
+
+
+
+        <div class="warning mt-5">
+
+          <div class="d-flex align-items-center">
+
+            <i class="fa-solid fa-triangle-exclamation me-3"></i>
+
+            <div>
+
+              <h5>Extended Preparation Time</h5>
+
+              <p class="mb-0">
+                This recipe requires more than 45 minutes to prepare. Plan accordingly!
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+
+
+
+        <ul class="nav nav-tabs mt-5 border-0">
+
+          <li class="nav-item">
+
+            <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#ingredients">
+
+              <i class="fa-solid fa-list-check me-2"></i>
+              Ingredients
+
+            </button>
+
+          </li>
+
+          <li class="nav-item">
+
+            <button class="nav-link" data-bs-toggle="tab" data-bs-target="#instructions">
+
+              <i class="fa-solid fa-book-open me-2"></i>
+              Instructions
+
+            </button>
+
+          </li>
+
+          <li class="nav-item">
+
+            <button class="nav-link" data-bs-toggle="tab" data-bs-target="#nutrition">
+
+              <i class="fa-solid fa-chart-pie me-2"></i>
+              Nutrition
+
+            </button>
+
+          </li>
+
+          <li class="nav-item">
+
+            <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tips">
+
+              <i class="fa-solid fa-lightbulb me-2"></i>
+              Chef's Tips
+
+            </button>
+
+          </li>
+
+        </ul>
+
+
+
+
+        <div class="tab-content mt-4">
+
+
+
+          <div class="tab-pane fade show active" id="ingredients">
+
+            <div class="ingredients-card">
+
+              <ul class="list-unstyled">
+
+                <li><span>1</span>2 potatoes, cubed</li>
+                <li><span>2</span>1 cauliflower, florets</li>
+                <li><span>3</span>2 carrots, sliced</li>
+                <li><span>4</span>1 can chickpeas</li>
+                <li><span>5</span>400ml coconut milk</li>
+                <li><span>6</span>3 tbsp curry powder</li>
+                <li><span>7</span>1 onion, diced</li>
+                <li><span>8</span>3 garlic cloves</li>
+                <li><span>9</span>Fresh spinach</li>
+                <li><span>10</span>Salt & Pepper</li>
+
+              </ul>
+
+            </div>
+
+          </div>
+
+
+
+          <div class="tab-pane fade" id="instructions">
+            <div>
+              <div class="ingr">
+                <span>1</span>
+                <p>Heat oil in a large pot. Sauté onion until soft, add garlic and curry powder, cook for 1 minute.
+
+                  2</p>
+              </div>
+              <div class="ingr">
+                <span>1</span>
+                <p>Heat oil in a large pot. Sauté onion until soft, add garlic and curry powder, cook for 1 minute.
+
+                  2</p>
+              </div>
+              <div class="ingr">
+                <span>1</span>
+                <p>Heat oil in a large pot. Sauté onion until soft, add garlic and curry powder, cook for 1 minute.
+
+                  2</p>
+              </div>
+              <div class="ingr">
+                <span>1</span>
+                <p>Heat oil in a large pot. Sauté onion until soft, add garlic and curry powder, cook for 1 minute.
+
+                  2</p>
+              </div>
+            </div>
+
+
+
+          </div>
+
+
+
+          <div class="tab-pane fade" id="nutrition">
+
+            <div class="ingredients-card">
+
+              <h4>Calories : 350 kcal</h4>
+
+              <h4>Protein : 12 g</h4>
+
+              <h4>Fat : 14 g</h4>
+
+            </div>
+
+          </div>
+
+          <div class="tab-pane fade" id="tips">
+
+            <div class="ingredients-card">
+
+              <p>
+                Add fresh coriander before serving for extra flavor.
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+        <div>
+          <button class="btn btn-primary w-100" onclick="change()">click</button>
+        </div>
+
+      </div>
+
+
+
+
+
+
+    </div>
+
+
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+
+</html>

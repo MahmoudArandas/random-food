@@ -1,0 +1,227 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-color: #fffaeb !important;
+  background: #fafafa;
+  font-family: Arial, Helvetica, sans-serif;
+}
+nav {
+  box-shadow: 3px 3px 3px 3px rgb(170, 170, 170);
+}
+.main {
+  padding: 50px;
+}
+.img-title {
+  width: 60px;
+  height: 60px;
+  margin-right: 10px;
+}
+.nav-item {
+  font-size: 20px;
+}
+
+#img-food {
+  background-image: url(/images/i2.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 20px;
+}
+.img-detailes {
+  background-color: whitesmoke;
+  border-radius: 20px;
+  padding: 5px;
+  width: 80%;
+  margin: auto;
+}
+.rat {
+  background-color: #fafafa;
+  padding: 10px;
+  width: 100%;
+  margin-left: -150px;
+  margin-top: 10px;
+  border-radius: 20px;
+  text-align: center;
+
+  height: 50px;
+  height: 50px;
+}
+.food-info {
+  padding: 20px;
+  border-radius: 0 30px 30px 0;
+}
+.easy {
+  background-color: #dcfce6 !important;
+  color: #008235 !important;
+  padding: 10px 18px;
+  border-radius: 30px;
+}
+
+.asian {
+  background-color: #dcebff !important;
+  color: #1447e6 !important;
+  padding: 10px 15px;
+  border-radius: 30px;
+}
+
+.icon-btn {
+  width: 65px;
+  height: 65px;
+  border: none;
+  border-radius: 18px;
+  background: #fff2de;
+  color: #ff6500;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.icon-btn:hover {
+  background: #ff6500;
+  color: #fff;
+}
+
+.warning {
+  background: #fff0f0;
+  border-left: 6px solid red;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+.warning i {
+  color: red;
+  font-size: 15px;
+}
+
+.warning h5 {
+  color: #b41414;
+  font-weight: bold;
+}
+
+.warning p {
+  color: red;
+}
+
+.nav-tabs .nav-link {
+  border: none;
+  color: #6b7280;
+  font-weight: 600;
+  font-size: 12px;
+  padding: 15px 25px;
+}
+
+.nav-tabs .nav-link.active {
+  color: #ff6500;
+  border-bottom: 3px solid #ff6500;
+  background: none;
+}
+
+.ingredients-card {
+  background: #fffaf0;
+
+  border-radius: 20px;
+
+  padding: 20px;
+
+  overflow-y: auto;
+}
+
+.ingredients-card::-webkit-scrollbar {
+  width: 8px;
+}
+
+.ingredients-card::-webkit-scrollbar-thumb {
+  background: #ffc9c9;
+
+  border-radius: 20px;
+}
+
+.ingredients-card li {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  margin-bottom: 20px;
+
+  font-size: 15px;
+
+  color: #364152;
+}
+
+.ingredients-card span {
+  width: 34px;
+
+  height: 34px;
+
+  background: #ff6b00;
+
+  border-radius: 50%;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  color: white;
+
+  font-weight: bold;
+
+  font-size: 15px;
+}
+.ingr {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  margin-top: 10px;
+}
+
+.ingr span {
+  font-size: 20px;
+  font-weight: bold;
+  padding: 20px;
+  background-color: #ff6900;
+  color: rgb(255, 255, 255);
+  border-radius: 10px;
+  margin-right: 15px;
+}
+.ingr p {
+  font-family:
+    ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
+    "Segoe UI Symbol", "Noto Color Emoji";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: oklch(0.373 0.034 259.733);
+}
+
+@media (max-width: 768px) {
+  .display-4 {
+    font-size: 40px;
+  }
+
+  .nav-tabs {
+    overflow-x: auto;
+
+    flex-wrap: nowrap;
+  }
+
+  .nav-tabs .nav-link {
+    white-space: nowrap;
+
+    font-size: 17px;
+  }
+
+  .ingredients-card li {
+    font-size: 20px;
+  }
+
+  .icon-btn {
+    width: 55px;
+
+    height: 55px;
+  }
+}
